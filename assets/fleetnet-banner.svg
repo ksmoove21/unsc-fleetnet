@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
+  <title id="title">UNSC FLEETNET · AS218293</title>
+  <rect x="2" y="2" width="1196" height="256" rx="25" fill="#10191d" stroke="#47746f" stroke-width="4"/>
+  <path d="M820 53h127l94 76 111-52M947 53l-8 154 102-78 111 52m-213 26h-98" stroke="#5d9b90" stroke-width="3" fill="none"/>
+  <g fill="#abf0cc" stroke="#10191d" stroke-width="3">
+    <circle cx="820" cy="53" r="7"/><circle cx="947" cy="53" r="9"/><circle cx="1041" cy="129" r="11"/><circle cx="939" cy="207" r="9"/><circle cx="841" cy="207" r="7"/><circle cx="1152" cy="77" r="7"/><circle cx="1152" cy="181" r="7"/>
+  </g>
+  <path d="M51 46h683M51 215h683" stroke="#355a58" stroke-width="2"/>
+  <text x="55" y="90" fill="#abf0cc" font-family="monospace" font-size="20" letter-spacing="4">PUBLIC ROUTING / AS218293</text>
+  <text x="51" y="149" fill="#eef5ef" font-family="sans-serif" font-weight="700" font-size="60" letter-spacing="2">UNSC FLEETNET</text>
+  <text x="55" y="189" fill="#c0cfd0" font-family="sans-serif" font-size="23">MULTI-SITE INTERNET ROUTING</text>
+</svg>
