@@ -6,7 +6,7 @@
 
 **AS218293 | Independently operated dual-stack network**
 
-FLEETNET connects UNSC sites to the public Internet through regional points of presence (POPs), multiple transit providers, and independently routed branches.
+FLEETNET is how UNSC connects its sites to the public Internet using its own autonomous system. It grew from a BGP lab into an operating network with multiple transit providers, regional points of presence (POPs), and independently routed branches. The design gives each branch control over where it exits while keeping public routing separate from private site access.
 
 ## Architecture
 
