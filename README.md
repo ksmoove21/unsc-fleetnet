@@ -28,6 +28,14 @@ flowchart LR
 
 Catalyst SD-WAN provides private intersite connectivity. [DN42](https://github.com/ksmoove21/unsc-dn42) is a separate routing domain.
 
+## Branch data flow
+
+Outbound IPv4 TCP/UDP sessions and their replies through the FleetNET POPs, branch edges, and firewall NAT boundaries.
+
+![FleetNET branch Internet NAT flows](assets/branch-data-flow.svg)
+
+[PDF](docs/branch-data-flow.pdf) · [Editable SVG](assets/branch-data-flow.svg)
+
 ## Sites and Roles
 
 | Location | Role and status |

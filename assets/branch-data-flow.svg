@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630" viewBox="0 0 1120 630" font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1120" height="630" rx="0" fill="#f5f8fb" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1120" height="132" rx="0" fill="#112941" stroke="none" stroke-width="1.5"/>
+<text x="38" y="32" fill="#82ded0" font-weight="700" font-size="15">FLEETNET   /   CURRENT IPv4   /   SV-4</text>
+<text x="37" y="78" fill="#ffffff" font-weight="700" font-size="38">Internet NAT flows</text>
+<text x="39" y="108" fill="#cadced" font-weight="400" font-size="18">TCP / UDP outbound sessions and their return traffic</text>
+<rect x="35" y="156" width="200" height="343" rx="9" fill="#e9f1f8" stroke="#c1d1df" stroke-width="1.5"/>
+<rect x="250" y="156" width="541" height="343" rx="9" fill="#ebf5f4" stroke="#bdd8d4" stroke-width="1.5"/>
+<rect x="805" y="156" width="280" height="343" rx="9" fill="#fff3e8" stroke="#deccb8" stroke-width="1.5"/>
+<text x="52" y="184" fill="#415b70" font-weight="700" font-size="14">EXTERNAL</text>
+<text x="268" y="184" fill="#415b70" font-weight="700" font-size="14">FLEETNET</text>
+<text x="822" y="184" fill="#70452b" font-weight="700" font-size="14">FIREWALL / NAT BOUNDARY</text>
+<text x="280" y="209" fill="#415b70" font-weight="700" font-size="13">BORDER POP</text>
+<text x="565" y="209" fill="#415b70" font-weight="700" font-size="13">BRANCH</text>
+<rect x="52" y="224" width="165" height="252" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<g stroke="#176c88" fill="none" stroke-width="2"><circle cx="126" cy="312" r="23"/><ellipse cx="126" cy="312" rx="11" ry="23"/><path d="M103 312h46 M108 299h36 M108 325h36"/></g>
+<text x="75" y="362" fill="#183149" font-weight="700" font-size="24">Internet</text>
+<text x="75" y="387" fill="#415b70" font-weight="400" font-size="14">Remote services</text>
+<rect x="274" y="224" width="213" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="275" y="225" width="5" height="68" rx="2" fill="#176c88" stroke="none" stroke-width="1.5"/>
+<text x="290" y="253" fill="#183149" font-weight="700" font-size="18">Anchor or Athens</text>
+<text x="290" y="276" fill="#415b70" font-weight="400" font-size="16">Border POPs</text>
+<rect x="555" y="224" width="211" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="556" y="225" width="5" height="68" rx="2" fill="#176c88" stroke="none" stroke-width="1.5"/>
+<text x="571" y="253" fill="#183149" font-weight="700" font-size="21">Citadel</text>
+<text x="571" y="276" fill="#415b70" font-weight="400" font-size="16">Branch edge</text>
+<rect x="824" y="224" width="242" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="825" y="225" width="5" height="68" rx="2" fill="#af5727" stroke="none" stroke-width="1.5"/>
+<text x="840" y="253" fill="#183149" font-weight="700" font-size="21">Cerberus</text>
+<text x="840" y="276" fill="#415b70" font-weight="400" font-size="16">104.128.232.242</text>
+<line x1="227" y1="249" x2="274" y2="249" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="218,249 229,244 229,254" fill="#145d87"/>
+<line x1="218" y1="271" x2="265" y2="271" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="274,271 263,266 263,276" fill="#067564"/>
+<line x1="496" y1="249" x2="555" y2="249" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="487,249 498,244 498,254" fill="#145d87"/>
+<line x1="487" y1="271" x2="546" y2="271" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="555,271 544,266 544,276" fill="#067564"/>
+<line x1="775" y1="249" x2="824" y2="249" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="766,249 777,244 777,254" fill="#145d87"/>
+<line x1="766" y1="271" x2="815" y2="271" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="824,271 813,266 813,276" fill="#067564"/>
+<rect x="274" y="315" width="213" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="275" y="316" width="5" height="68" rx="2" fill="#176c88" stroke="none" stroke-width="1.5"/>
+<text x="290" y="344" fill="#183149" font-weight="700" font-size="18">Anchor or Athens</text>
+<text x="290" y="367" fill="#415b70" font-weight="400" font-size="16">Border POPs</text>
+<rect x="555" y="315" width="211" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="556" y="316" width="5" height="68" rx="2" fill="#176c88" stroke="none" stroke-width="1.5"/>
+<text x="571" y="344" fill="#183149" font-weight="700" font-size="21">Stronghold</text>
+<text x="571" y="367" fill="#415b70" font-weight="400" font-size="16">Branch edge</text>
+<rect x="824" y="315" width="242" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="825" y="316" width="5" height="68" rx="2" fill="#af5727" stroke="none" stroke-width="1.5"/>
+<text x="840" y="344" fill="#183149" font-weight="700" font-size="21">Chimera</text>
+<text x="840" y="367" fill="#415b70" font-weight="400" font-size="16">104.128.232.244</text>
+<line x1="227" y1="340" x2="274" y2="340" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="218,340 229,335 229,345" fill="#145d87"/>
+<line x1="218" y1="362" x2="265" y2="362" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="274,362 263,357 263,367" fill="#067564"/>
+<line x1="496" y1="340" x2="555" y2="340" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="487,340 498,335 498,345" fill="#145d87"/>
+<line x1="487" y1="362" x2="546" y2="362" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="555,362 544,357 544,367" fill="#067564"/>
+<line x1="775" y1="340" x2="824" y2="340" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="766,340 777,335 777,345" fill="#145d87"/>
+<line x1="766" y1="362" x2="815" y2="362" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="824,362 813,357 813,367" fill="#067564"/>
+<rect x="274" y="406" width="213" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="275" y="407" width="5" height="68" rx="2" fill="#176c88" stroke="none" stroke-width="1.5"/>
+<text x="290" y="435" fill="#183149" font-weight="700" font-size="18">Anchor or Athens</text>
+<text x="290" y="458" fill="#415b70" font-weight="400" font-size="16">Border POPs</text>
+<rect x="555" y="406" width="211" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="556" y="407" width="5" height="68" rx="2" fill="#176c88" stroke="none" stroke-width="1.5"/>
+<text x="571" y="435" fill="#183149" font-weight="700" font-size="21">Anvil</text>
+<text x="571" y="458" fill="#415b70" font-weight="400" font-size="16">Branch edge</text>
+<rect x="824" y="406" width="242" height="70" rx="9" fill="#ffffff" stroke="#cedce7" stroke-width="1.5"/>
+<rect x="825" y="407" width="5" height="68" rx="2" fill="#af5727" stroke="none" stroke-width="1.5"/>
+<text x="840" y="435" fill="#183149" font-weight="700" font-size="21">Gryffon</text>
+<text x="840" y="458" fill="#415b70" font-weight="400" font-size="16">104.128.232.245</text>
+<line x1="227" y1="431" x2="274" y2="431" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="218,431 229,426 229,436" fill="#145d87"/>
+<line x1="218" y1="453" x2="265" y2="453" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="274,453 263,448 263,458" fill="#067564"/>
+<line x1="496" y1="431" x2="555" y2="431" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="487,431 498,426 498,436" fill="#145d87"/>
+<line x1="487" y1="453" x2="546" y2="453" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="555,453 544,448 544,458" fill="#067564"/>
+<line x1="775" y1="431" x2="824" y2="431" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="766,431 777,426 777,436" fill="#145d87"/>
+<line x1="766" y1="453" x2="815" y2="453" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="824,453 813,448 813,458" fill="#067564"/>
+<rect x="35" y="519" width="1050" height="63" rx="9" fill="#ffffff" stroke="#c7d6e2" stroke-width="1.5"/>
+<line x1="63" y1="543" x2="117" y2="543" stroke="#145d87" stroke-width="2.8"/>
+<polygon points="54,543 65,538 65,548" fill="#145d87"/>
+<text x="131" y="549" fill="#183149" font-weight="700" font-size="16">Outbound: source translated at firewall</text>
+<line x1="607" y1="543" x2="661" y2="543" stroke="#067564" stroke-width="2.8" stroke-dasharray="6 5"/>
+<polygon points="670,543 659,538 659,548" fill="#067564"/>
+<text x="683" y="549" fill="#183149" font-weight="700" font-size="16">Return: destination is the public NAT IP</text>
+<text x="54" y="570" fill="#415b70" font-weight="400" font-size="14">Destination ports vary by remote service. Unsolicited inbound traffic is outside this view.</text>
+<text x="38" y="610" fill="#415b70" font-weight="700" font-size="13">UA-4   |   REV 2.0   |   NAT-ONLY VIEW</text>
+</svg>
